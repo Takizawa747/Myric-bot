@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last Updated:** November 23, 2026
+**Last Updated:** December 23, 2026
 
 ## 1. Introduction
 
@@ -75,6 +75,13 @@ To see which features are used and keep the Bot healthy, the Bot counts per day 
 ### 2.8 Admin audit log
 Myric Support visits of a server's dashboard (at most one entry per hour) and every change the support team makes there are recorded the same way (see 10). When the Bot owner or a trusted staff member uses an owner tool (for example a Bot ban, a balance change or an answer to a modmail), the action is recorded: who did it (ID and name), what was done, the target (for example a user ID or a server) and when. This keeps the team accountable. The log is kept for **180 days** and, like moderation records, is not removed on a deletion request.
 
+### 2.9 Help chat on myricbot.com
+The buttons in the website's help chat show ready answers and send nothing. When you type a question, it is answered by AI: your question and the last two questions and answers of that chat are sent to Cloudflare Workers AI. Cloudflare states that it does not use this text to train AI models and does not keep it after answering.
+
+We do not store the conversation; it is gone when you close the page. To limit abuse we count questions per day under a scrambled code made from the IP address. The code changes daily, the IP address itself is not stored, and the counter is erased every night.
+
+AI can be wrong. Please do not type passwords or private details into the chat.
+
 ## 3. How We Use Your Information
 
 Only to provide Bot features: economy, leveling, games, moderation, server protection (automod, anti-nuke, anti-raid, verification), triggers, welcome and leave messages, announcements, sticky messages, auto-react, tickets, giveaways, polls, suggestions, starboard, role panels, reaction roles, counting, honeypot protection, role persist and server settings (in Discord and on the dashboard).
@@ -135,7 +142,7 @@ You must be old enough to use Discord (at least 13, or higher where your country
 - **flagcdn.com** — the flag game shows flag pictures hosted there (Discord loads the picture); no user data is sent
 - **top.gg** — the bot list where you can vote for Myric. When you vote, top.gg sends your Discord user ID (and whether its weekend bonus is on) to the Bot; when you press *Claim my reward*, the Bot sends your Discord user ID to top.gg to ask whether you voted. What you do on top.gg itself is covered by top.gg's privacy policy
 - **Our cloud hosting provider (EU)** — runs the server the Bot and the dashboard run on; it only stores the data for us and does not use it for anything else
-- **Cloudflare** — the dashboard is reached through a Cloudflare Tunnel (encrypted HTTPS; the server's own address stays hidden), and the static website `myricbot.com` is hosted by Cloudflare (no cookies, no trackers, no analytics). Cloudflare passes the requests on and does not get any data from the Bot's database
+- **Cloudflare** — the dashboard is reached through a Cloudflare Tunnel (encrypted HTTPS; the server's own address stays hidden), and the static website `myricbot.com` is hosted by Cloudflare (no cookies, no trackers, no analytics). Cloudflare passes the requests on and does not get any data from the Bot's database. It also runs the AI that answers typed questions in the help chat (see 2.9)
 
 ## 9. Security
 
